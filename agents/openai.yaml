@@ -1,0 +1,6 @@
+interface:
+  display_name: "Third-Angle"
+  short_description: "Independent third-party objectivity, anti-sycophancy, and anti-bluffing calibration for coding agents."
+  default_prompt: "Apply third-angle calibration to review this plan or implementation objectively, flag any unverified assumptions, and give a direct verdict."
+policy:
+  allow_implicit_invocation: true

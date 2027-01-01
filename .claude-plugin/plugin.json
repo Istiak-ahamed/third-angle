@@ -1,0 +1,17 @@
+{
+  "name": "third-angle",
+  "version": "0.1.0",
+  "description": "Portable anti-sycophancy, anti-bluffing, and anti-scolding behavioral calibration skill for AI coding agents and LLMs.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "anti-sycophancy",
+    "epistemic-honesty",
+    "behavioral-calibration",
+    "code-review",
+    "red-team",
+    "skill"
+  ],
+  "skills": [
+    "./skills/third-angle"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "third-angle",
+  "version": "0.1.0",
+  "description": "Portable anti-sycophancy, anti-bluffing, and anti-scolding behavioral calibration skill and core rules for AI coding agents and LLMs.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "third-angle": "./bin/third-angle.mjs"
+  },
+  "files": [
+    ".claude-plugin/",
+    "agents/",
+    "bin/",
+    "prompts/",
+    "scripts/",
+    "skills/",
+    "variants/",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "tokens": "node scripts/token-stats.mjs",
+    "install-skill": "node bin/third-angle.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "gemini-skills",
+    "anti-sycophancy",
+    "prompt-engineering",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Istiak-ahamed/third-angle.git"
+  },
+  "homepage": "https://github.com/Istiak-ahamed/third-angle#readme",
+  "bugs": {
+    "url": "https://github.com/Istiak-ahamed/third-angle/issues"
+  }
+}

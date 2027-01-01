@@ -1,0 +1,15 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Node / Build
+node_modules/
+npm-debug.log*
+
+# Generated Gemini upload bundle (if tested locally inside repo)
+third-angle-gemini-skill/
